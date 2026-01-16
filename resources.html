@@ -1,0 +1,581 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  
+  <title>Resources | MLJ Trust</title>
+  <meta name="description" content="A collection of downloadable resources from the MLJ Trust">
+  
+  <!-- Tailwind CSS via CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  
+  <!-- Google Fonts - Poppins -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;700&display=swap" rel="stylesheet">
+  
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Poppins', 'ui-sans-serif', 'system-ui', 'sans-serif'],
+          },
+          colors: {
+            gold: {
+              100: '#fcf0c9',
+              400: '#f3b32c',
+              500: '#e89013',
+              600: '#d16e0e',
+              700: '#ad4e10',
+              1000: '#a0732f',
+              1200: '#977030',
+            },
+            overcast: {
+              400: '#87aac5',
+              500: '#557b9a',
+              550: '#586c7c',
+              575: '#4b5d6b',
+              600: '#36556d',
+              700: '#264862',
+              800: '#132e46',
+              900: '#051a34',
+            },
+            stone: {
+              200: '#e5e8eb',
+              300: '#d1d6db',
+              400: '#9ca5af',
+              500: '#6c747f',
+              600: '#4c5862',
+              700: '#384450',
+              800: '#24323e',
+              900: '#121a26',
+            },
+            sky: {
+              300: '#96c2e3',
+              500: '#3887bf',
+              700: '#225682',
+              800: '#204b6f',
+              900: '#1f3f5b',
+            },
+            greyscale: {
+              50: '#f6f6f6',
+              100: '#e2e2e2',
+              300: '#efece7',
+              600: '#3e5364',
+            },
+          },
+        },
+      },
+    }
+  </script>
+  
+  <style>
+    /* Custom page styles matching MLJ Trust */
+    html {
+      font-family: 'Poppins', system-ui, sans-serif;
+      scroll-behavior: smooth;
+    }
+    
+    h1, h2, h3, h4, h5, h6, p {
+      color: #e2e2e2;
+    }
+    
+    ._page {
+      background-image: linear-gradient(to top left, #182632, #264862);
+      color: #fff;
+    }
+    
+    ._panel {
+      border-radius: 0.25rem;
+      background-image: linear-gradient(to top, #c3c8cd, #fff);
+      padding: 2rem;
+      color: #121a26;
+      box-shadow: 0 10px 15px -3px rgba(5, 26, 52, 0.3), 0 4px 6px -4px rgba(5, 26, 52, 0.2);
+    }
+    
+    ._mobile-header {
+      margin-left: -1.75rem;
+      margin-right: -1.75rem;
+      margin-top: -2.5rem;
+      background-image: linear-gradient(to top left, #e5e8eb, #fff);
+      padding: 0.75rem;
+      color: #121a26;
+      box-shadow: 0 10px 15px -3px rgba(5, 26, 52, 0.3), 0 4px 6px -4px rgba(5, 26, 52, 0.2);
+    }
+    
+    ._container {
+      -ms-overflow-style: none;
+      scrollbar-width: none;
+    }
+    
+    ._container::-webkit-scrollbar {
+      display: none;
+    }
+    
+    /* Breadcrumbs styling */
+    ._crumbs {
+      display: flex;
+      flex-wrap: wrap;
+      padding-bottom: 0.75rem;
+    }
+    
+    ._crumbs li {
+      display: inline-flex;
+      padding-right: 0.75rem;
+      line-height: 1.5rem;
+      color: #f9fafb;
+    }
+    
+    ._crumbs li:after {
+      margin-left: 0.75rem;
+      color: #c27803;
+      content: "";
+    }
+    
+    ._crumbs li:last-child:after {
+      content: none;
+    }
+    
+    ._crumbs li:after {
+      background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 12 12'%3E%3Cg stroke-width='2' fill='none' stroke='hsla(44, 100%, 48%, 1.0)' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpolyline points='4.5 0.5 8.5 6 4.5 11.5'%3E%3C/polyline%3E%3C/g%3E%3C/svg%3E");
+      background-repeat: no-repeat;
+      background-position: 50%;
+      width: 12px;
+    }
+    
+    /* Resource card hover effect */
+    .resource-card {
+      transition: all 0.2s ease;
+    }
+    
+    .resource-card:hover {
+      transform: translateY(-2px);
+    }
+    
+    /* Download button animation */
+    .download-btn {
+      transition: all 0.2s ease;
+    }
+    
+    .download-btn:hover {
+      transform: scale(1.05);
+    }
+    
+    /* Search form styling */
+    #search-form {
+      display: none;
+    }
+    
+    #search-form.show {
+      display: flex !important;
+    }
+  </style>
+</head>
+
+<body class="_page bg-fixed min-h-screen px-4 xl:px-0">
+  
+  <section class="_container lg:overflow-scroll flex flex-col lg:flex-row max-w-6xl xl:max-w-[86vw] 2xl:max-w-[80vw] px-2 pt-6 lg:pt-8 gap-12 mx-3 lg:mx-auto mb-[120px] md:mb-0">
+    
+    <!-- Mobile Header -->
+    <header class="_mobile-header top-0 z-20 flex flex-row flex-wrap justify-between lg:hidden">
+      <a href="/">
+        <img src="https://www.mljtrust.org/static/images/mlj-logo.7bc0aee00bb7.svg" alt="MLJ Trust Logo" class="w-40 sm:w-48 basis-1/3" width="auto" height="auto" />
+      </a>
+      <div class="flex items-center">
+        <div class="space-y-2 cursor-pointer flex flex-col justify-center items-end" onclick="toggleMobileMenu()">
+          <div class="w-8 h-0.5 bg-overcast-800"></div>
+          <div class="w-8 h-0.5 bg-overcast-800"></div>
+          <div class="w-8 h-0.5 bg-overcast-800"></div>
+        </div>
+      </div>
+      
+      <!-- Mobile Menu (hidden by default) -->
+      <div id="mobile-menu" class="basis-full hidden transition-all">
+        <ul class="divide-y divide-stone-300">
+          <li class="mt-5">
+            <a class="block text-center uppercase tracking-wide text-sky-800 hover:text-sky-500 p-2 transition-all" href="https://www.mljtrust.org/sermons/">Sermons</a>
+          </li>
+          <li>
+            <a class="block text-center uppercase tracking-wide text-sky-800 hover:text-sky-500 p-2 transition-all" href="#">Resources</a>
+          </li>
+          <li>
+            <a class="block text-center uppercase tracking-wide text-sky-800 hover:text-sky-500 p-2 transition-all" href="https://www.mljtrust.org/blog/">Blog</a>
+          </li>
+          <li>
+            <a class="block text-center uppercase tracking-wide text-sky-800 hover:text-sky-500 p-2 transition-all" href="https://www.mljtrust.org/meet-mlj/">About</a>
+          </li>
+          <li>
+            <a class="block text-center uppercase tracking-wide text-sky-800 hover:text-sky-500 p-2 transition-all" href="https://donatenow.networkforgood.org/mljtrust">Donate</a>
+          </li>
+        </ul>
+        <div class="flex flex-row justify-center py-4 text-overcast-500">
+          <a href="https://twitter.com/TheMLJTrust" title="MLJ Trust on Twitter">
+            <img alt="Twitter" src="https://www.mljtrust.org/static/images/logo-twitter.d9f5b64e3dd5.svg" class="w-6 mx-1" />
+          </a>
+          <a href="https://www.facebook.com/mljtrust/" title="MLJ Trust on Facebook">
+            <img alt="Facebook" src="https://www.mljtrust.org/static/images/logo-facebook.c8620aa8fc66.svg" class="w-6 mx-1" />
+          </a>
+          <a href="https://www.youtube.com/@MLJTrust" title="MLJ Trust on YouTube">
+            <img alt="YouTube" src="https://www.mljtrust.org/static/images/youtube-logo.d845f5475a05.svg" class="w-6 mx-1 mt-1" />
+          </a>
+        </div>
+        <p class="text-stone-600 text-xs mt-4 text-center">&copy; 2026 MLJ Trust</p>
+      </div>
+    </header>
+    
+    <!-- Sidebar (Desktop) -->
+    <aside class="hidden top-0 gap-6 lg:flex flex-col sticky md:max-w-[345px] z-20">
+      <div class="_panel">
+        <a href="https://www.mljtrust.org/">
+          <img alt="MLJ Trust Logo" src="https://www.mljtrust.org/static/images/mlj-logo.7bc0aee00bb7.svg" width="auto" height="auto" />
+        </a>
+        <p class="mt-3 text-xs text-overcast-500">An audio library of the sermons of Dr. Martyn Lloyd-Jones.</p>
+        
+        <ul class="mt-4 divide-y divide-stone-300">
+          <li class="mt-5">
+            <a class="block text-center uppercase tracking-wide text-sky-800 hover:text-sky-500 p-2 transition-all" href="https://www.mljtrust.org/sermons/">Sermons</a>
+          </li>
+          <li>
+            <a class="block text-center uppercase tracking-wide text-sky-800 hover:text-sky-500 p-2 transition-all font-bold" href="#">Resources</a>
+          </li>
+          <li>
+            <a class="block text-center uppercase tracking-wide text-sky-800 hover:text-sky-500 p-2 transition-all" href="https://www.mljtrust.org/blog/">Blog</a>
+          </li>
+          <li>
+            <a class="block text-center uppercase tracking-wide text-sky-800 hover:text-sky-500 p-2 transition-all" href="https://www.mljtrust.org/meet-mlj/">About</a>
+          </li>
+          <li>
+            <a class="block text-center uppercase tracking-wide text-sky-800 hover:text-sky-500 p-2 transition-all" href="https://donatenow.networkforgood.org/mljtrust">Donate</a>
+          </li>
+        </ul>
+        
+        <div class="flex flex-row justify-center py-2 pt-4 text-overcast-500">
+          <a href="https://twitter.com/TheMLJTrust" title="MLJ Trust on Twitter">
+            <img alt="Twitter" src="https://www.mljtrust.org/static/images/logo-twitter.d9f5b64e3dd5.svg" class="w-6 mx-1" />
+          </a>
+          <a href="https://www.facebook.com/mljtrust/" title="MLJ Trust on Facebook">
+            <img alt="Facebook" src="https://www.mljtrust.org/static/images/logo-facebook.c8620aa8fc66.svg" class="w-6 mx-1" />
+          </a>
+          <a href="https://www.youtube.com/@MLJTrust" title="MLJ Trust on YouTube">
+            <img alt="YouTube" src="https://www.mljtrust.org/static/images/youtube-logo.d845f5475a05.svg" class="w-6 mx-1 mt-1" />
+          </a>
+        </div>
+        
+        <ul class="flex gap-2 text-xs my-3 justify-between">
+          <li>
+            <a class="text-stone-500 hover:text-gold-500" href="https://www.mljtrust.org/our-board/">Board</a>
+          </li>
+          <li>
+            <a class="text-stone-500 hover:text-gold-500" href="https://www.mljtrust.org/endorsements/">Endorsements</a>
+          </li>
+          <li>
+            <a class="text-stone-500 hover:text-gold-500" href="https://www.mljtrust.org/terms-use/">Terms</a>
+          </li>
+          <li>
+            <a class="text-stone-500 hover:text-gold-500" href="https://www.mljtrust.org/faqs/">Contact / FAQ</a>
+          </li>
+        </ul>
+        <p class="text-stone-600 text-xs mt-4">&copy; 2026 MLJ Trust</p>
+      </div>
+      
+      <!-- Subscribe Panel -->
+      <div class="_panel py-6">
+        <form action="/subscribe/" method="post">
+          <h4 class="block text-sky-800 uppercase text-xl font-bold">Subscribe</h4>
+          <div class="w-full text-center text-sm text-stone-600 pt-2">
+            Sign up to receive emails from the official MLJ Trust
+          </div>
+          <div class="flex flex-row pt-2">
+            <input type="email" name="email" class="basis-auto grow py-2 px-4 max-w-[60%] text-black rounded-sm text-xs border border-stone-200" placeholder="martyn@mljtrust.org" required>
+            <input type="submit" value="Subscribe" class="uppercase text-sm text-white bg-gradient-to-r from-gold-400 to-gold-500 rounded ml-4 py-2 px-4 border-2 border-gold-600/70 transition-all cursor-pointer hover:text-stone-50 hover:bg-gold-500 hover:border-gold-600">
+          </div>
+        </form>
+      </div>
+      
+      <!-- Download Resources Panel -->
+      <div class="_panel py-6 mb-32">
+        <h4 class="text-sky-800 uppercase text-xl font-bold">Resources</h4>
+        <p class="text-stone-600 text-sm pt-2 pb-4">
+          Free downloadable PDFs, study guides, and materials to deepen your understanding of Dr. Lloyd-Jones's teachings.
+        </p>
+        <div class="mt-4 text-stone-600 text-xs">
+          Site and preaching app by
+          <a class="py-1 text-stone-500 hover:text-gold-500" href="https://fiveq.com">FiveQ</a>
+        </div>
+      </div>
+    </aside>
+    
+    <!-- Main Content -->
+    <main class="flex flex-col grow gap-6 2xl:min-w-[759px]">
+      
+      <!-- Breadcrumbs and Search Header -->
+      <header class="flex flex-row flex-wrap items-center justify-between pb-3">
+        <ul class="_crumbs flex flex-wrap pb-3">
+          <li class="whitespace-nowrap">
+            <a href="https://www.mljtrust.org/" class="flex items-center text-white/80 hover:text-white">
+              <i>
+                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16">
+                  <g fill="currentColor">
+                    <path d="M11,16h2c0.6,0,1-0.4,1-1V8h1v0c0.3,0,0.6-0.1,0.8-0.3c0.4-0.4,0.3-1-0.1-1.4l-7-6c-0.4-0.3-0.9-0.3-1.3,0 l-7,6c-0.4,0.4-0.5,1-0.1,1.4C0.4,7.9,0.7,8,1,8c0.2,0,1,0,1,0v7c0,0.6,0.4,1,1,1h2c0.6,0,1-0.4,1-1v-3h4v3C10,15.6,10.4,16,11,16z"></path>
+                  </g>
+                </svg>
+              </i>
+              <span class="hidden">Home</span>
+            </a>
+          </li>
+          <li>
+            <a href="#"><span class="text-white/80 hover:text-white">Resources</span></a>
+          </li>
+        </ul>
+        <div class="_search-trigger order-2 bg-transparent py-1 px-2 ml-auto text-xs text-center w-24 rounded text-white/80 cursor-pointer border border-white/50 uppercase" onclick="showSearch()">Search</div>
+      </header>
+      
+      <!-- Search Form (hidden by default) -->
+      <div id="search-form" class="hidden flex-row flex-wrap md:flex-nowrap justify-between sm:justify-start gap-3 p-4 rounded-t bg-overcast-550 mb-4">
+        <form action="https://www.mljtrust.org/search/" method="get" class="flex flex-row flex-wrap md:flex-nowrap gap-3 w-full">
+          <input name="q" type="text" class="basis-full sm:basis-auto grow max-w-[100%] rounded-sm py-3 sm:py-2 px-4 text-black" placeholder="Search Resources" value="" />
+          <input type="submit" class="uppercase text-white bg-gradient-to-r from-gold-400 to-gold-500 rounded-lg py-2 px-6 border-2 border-gold-500/70 transition-all cursor-pointer hover:text-stone-50 hover:bg-gold-500 hover:border-gold-500" value="Search" />
+          <button type="button" onclick="hideSearch()" class="uppercase text-white bg-overcast-600 rounded-lg py-2 px-6 border-2 border-gold-500/70 transition-all cursor-pointer hover:bg-overcast-700">Close</button>
+        </form>
+      </div>
+      
+      <!-- Hero Section -->
+      <div class="pb-6 mb-6 border-b border-white/20">
+        <h1 class="text-3xl md:text-4xl font-bold text-white mb-4 uppercase">Resources</h1>
+        <p class="text-white/80 text-sm md:text-base leading-relaxed max-w-2xl">
+          Explore our collection of free downloadable resources featuring the teachings of Dr. Martyn Lloyd-Jones. 
+          These PDFs, study guides, and supplementary materials are designed to help you go deeper in your 
+          understanding of Scripture and Reformed theology.
+        </p>
+      </div>
+      
+      <!-- Resources Grid -->
+      <div class="grid grid-cols-1 md:grid-cols-2 2xl:grid-cols-3 gap-6">
+        
+        <!-- Resource Card 1 -->
+        <div class="resource-card flex flex-col justify-start relative bg-gradient-to-t from-overcast-400/30 to-overcast-500/20 w-full rounded cursor-pointer hover:shadow-lg hover:shadow-overcast-900 p-5 text-white">
+          <div class="flex-grow">
+            <div class="flex items-start justify-between mb-2">
+              <span class="inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-medium bg-gold-500/20 text-gold-400">
+                PDF
+              </span>
+            </div>
+            <h3 class="font-bold font-sans tracking-wide text-lg leading-tight text-white mb-2">
+              Keys to Holy Spirit Power in Revival
+            </h3>
+            <p class="text-xs mt-2 text-white/50 leading-normal line-clamp-4 overflow-hidden mb-4">
+              An exploration of the essential principles behind genuine spiritual revival and the work of the Holy Spirit. 
+              Dr. Lloyd-Jones examines the biblical foundations for understanding how God moves in power through His people, 
+              drawing from historical examples and Scripture to illuminate the path to authentic spiritual awakening.
+            </p>
+          </div>
+          <div class="mt-auto pt-4 flex items-center justify-between border-t border-white/10">
+            <span class="text-xs text-white/40">1.2 MB</span>
+            <a href="https://mlj-media.b-cdn.net/Keys-to-Holy-Spirit-Power-in-Revival.pdf" 
+               class="download-btn inline-flex items-center gap-2 bg-stone-900/70 hover:bg-gold-500 text-white text-xs py-2 px-4 rounded-full transition-all"
+               download>
+              <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4" />
+              </svg>
+              Download
+            </a>
+          </div>
+        </div>
+        
+        <!-- Resource Card 2 -->
+        <div class="resource-card flex flex-col justify-start relative bg-gradient-to-t from-overcast-400/30 to-overcast-500/20 w-full rounded cursor-pointer hover:shadow-lg hover:shadow-overcast-900 p-5 text-white">
+          <div class="flex-grow">
+            <div class="flex items-start justify-between mb-2">
+              <span class="inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-medium bg-gold-500/20 text-gold-400">
+                PDF
+              </span>
+            </div>
+            <h3 class="font-bold font-sans tracking-wide text-lg leading-tight text-white mb-2">
+              Understanding Romans: A Study Guide
+            </h3>
+            <p class="text-xs mt-2 text-white/50 leading-normal line-clamp-4 overflow-hidden mb-4">
+              A comprehensive study companion to Dr. Lloyd-Jones's exposition of the Book of Romans. 
+              This guide provides chapter summaries, key theological concepts, discussion questions, 
+              and cross-references to help readers engage more deeply with Paul's magnificent epistle.
+            </p>
+          </div>
+          <div class="mt-auto pt-4 flex items-center justify-between border-t border-white/10">
+            <span class="text-xs text-white/40">2.8 MB</span>
+            <a href="#" 
+               class="download-btn inline-flex items-center gap-2 bg-stone-900/70 hover:bg-gold-500 text-white text-xs py-2 px-4 rounded-full transition-all"
+               download>
+              <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4" />
+              </svg>
+              Download
+            </a>
+          </div>
+        </div>
+        
+        <!-- Resource Card 3 -->
+        <div class="resource-card flex flex-col justify-start relative bg-gradient-to-t from-overcast-400/30 to-overcast-500/20 w-full rounded cursor-pointer hover:shadow-lg hover:shadow-overcast-900 p-5 text-white">
+          <div class="flex-grow">
+            <div class="flex items-start justify-between mb-2">
+              <span class="inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-medium bg-gold-500/20 text-gold-400">
+                PDF
+              </span>
+            </div>
+            <h3 class="font-bold font-sans tracking-wide text-lg leading-tight text-white mb-2">
+              Spiritual Depression: Its Causes and Cure
+            </h3>
+            <p class="text-xs mt-2 text-white/50 leading-normal line-clamp-4 overflow-hidden mb-4">
+              Based on Dr. Lloyd-Jones's classic work addressing the struggle that many Christians face with 
+              spiritual despondency. This resource provides biblical answers to the problem of unhappiness 
+              among believers and practical guidance for finding joy in the Christian life.
+            </p>
+          </div>
+          <div class="mt-auto pt-4 flex items-center justify-between border-t border-white/10">
+            <span class="text-xs text-white/40">1.5 MB</span>
+            <a href="#" 
+               class="download-btn inline-flex items-center gap-2 bg-stone-900/70 hover:bg-gold-500 text-white text-xs py-2 px-4 rounded-full transition-all"
+               download>
+              <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4" />
+              </svg>
+              Download
+            </a>
+          </div>
+        </div>
+        
+        <!-- Resource Card 4 -->
+        <div class="resource-card flex flex-col justify-start relative bg-gradient-to-t from-overcast-400/30 to-overcast-500/20 w-full rounded cursor-pointer hover:shadow-lg hover:shadow-overcast-900 p-5 text-white">
+          <div class="flex-grow">
+            <div class="flex items-start justify-between mb-2">
+              <span class="inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-medium bg-gold-500/20 text-gold-400">
+                PDF
+              </span>
+            </div>
+            <h3 class="font-bold font-sans tracking-wide text-lg leading-tight text-white mb-2">
+              The Sermon on the Mount: Exposition Notes
+            </h3>
+            <p class="text-xs mt-2 text-white/50 leading-normal line-clamp-4 overflow-hidden mb-4">
+              Detailed exposition notes covering Dr. Lloyd-Jones's magisterial treatment of Matthew 5-7. 
+              These notes distill the key insights from his sermons on Jesus's most famous discourse, 
+              providing a valuable reference for personal study and teaching preparation.
+            </p>
+          </div>
+          <div class="mt-auto pt-4 flex items-center justify-between border-t border-white/10">
+            <span class="text-xs text-white/40">3.4 MB</span>
+            <a href="#" 
+               class="download-btn inline-flex items-center gap-2 bg-stone-900/70 hover:bg-gold-500 text-white text-xs py-2 px-4 rounded-full transition-all"
+               download>
+              <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4" />
+              </svg>
+              Download
+            </a>
+          </div>
+        </div>
+        
+        <!-- Resource Card 5 -->
+        <div class="resource-card flex flex-col justify-start relative bg-gradient-to-t from-overcast-400/30 to-overcast-500/20 w-full rounded cursor-pointer hover:shadow-lg hover:shadow-overcast-900 p-5 text-white">
+          <div class="flex-grow">
+            <div class="flex items-start justify-between mb-2">
+              <span class="inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-medium bg-gold-500/20 text-gold-400">
+                PDF
+              </span>
+            </div>
+            <h3 class="font-bold font-sans tracking-wide text-lg leading-tight text-white mb-2">
+              Preaching and Preachers: Key Principles
+            </h3>
+            <p class="text-xs mt-2 text-white/50 leading-normal line-clamp-4 overflow-hidden mb-4">
+              A summary of Dr. Lloyd-Jones's essential teachings on the art and calling of preaching. 
+              This resource captures his passionate conviction about expository preaching, the primacy 
+              of the pulpit, and the preacher's sacred responsibility to faithfully proclaim God's Word.
+            </p>
+          </div>
+          <div class="mt-auto pt-4 flex items-center justify-between border-t border-white/10">
+            <span class="text-xs text-white/40">890 KB</span>
+            <a href="#" 
+               class="download-btn inline-flex items-center gap-2 bg-stone-900/70 hover:bg-gold-500 text-white text-xs py-2 px-4 rounded-full transition-all"
+               download>
+              <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4" />
+              </svg>
+              Download
+            </a>
+          </div>
+        </div>
+        
+        <!-- Resource Card 6 -->
+        <div class="resource-card flex flex-col justify-start relative bg-gradient-to-t from-overcast-400/30 to-overcast-500/20 w-full rounded cursor-pointer hover:shadow-lg hover:shadow-overcast-900 p-5 text-white">
+          <div class="flex-grow">
+            <div class="flex items-start justify-between mb-2">
+              <span class="inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-medium bg-gold-500/20 text-gold-400">
+                PDF
+              </span>
+            </div>
+            <h3 class="font-bold font-sans tracking-wide text-lg leading-tight text-white mb-2">
+              The Doctrine of the Church: An Overview
+            </h3>
+            <p class="text-xs mt-2 text-white/50 leading-normal line-clamp-4 overflow-hidden mb-4">
+              An overview of Dr. Lloyd-Jones's teaching on ecclesiology - the doctrine of the church. 
+              This document explores what the Bible teaches about the nature, purpose, and marks of 
+              a true church, drawing from his extensive ministry and writings on this vital subject.
+            </p>
+          </div>
+          <div class="mt-auto pt-4 flex items-center justify-between border-t border-white/10">
+            <span class="text-xs text-white/40">1.1 MB</span>
+            <a href="#" 
+               class="download-btn inline-flex items-center gap-2 bg-stone-900/70 hover:bg-gold-500 text-white text-xs py-2 px-4 rounded-full transition-all"
+               download>
+              <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4" />
+              </svg>
+              Download
+            </a>
+          </div>
+        </div>
+        
+      </div>
+      
+      <!-- Resources Sign-up Section -->
+      <div class="mt-8 pt-8 pb-6 border-t border-white/20">
+        <h3 class="text-xl font-bold text-white mb-3 uppercase">Get Latest Resources in Your Mailbox</h3>
+        <p class="text-white/70 text-sm leading-relaxed mb-4">
+          Sign up to receive notifications when new resources are added to our collection. Stay updated with 
+          the latest study guides, PDFs, and supplementary materials from the MLJ Trust.
+        </p>
+        <form action="/subscribe/resources/" method="post" class="flex flex-row flex-wrap md:flex-nowrap gap-3">
+          <input type="email" name="email" class="basis-full md:basis-auto grow py-2 px-4 rounded-sm bg-white text-black border border-stone-200 focus:outline-none focus:ring-2 focus:ring-gold-500" placeholder="your@email.com" required>
+          <input type="submit" value="Subscribe" class="uppercase text-sm text-white bg-gradient-to-r from-gold-400 to-gold-500 rounded-lg py-2 px-6 border-2 border-gold-600/70 transition-all cursor-pointer hover:text-stone-50 hover:bg-gold-500 hover:border-gold-600">
+        </form>
+      </div>
+      
+    </main>
+    
+  </section>
+  
+  <script>
+    // Mobile menu toggle
+    function toggleMobileMenu() {
+      const menu = document.getElementById('mobile-menu');
+      menu.classList.toggle('hidden');
+    }
+    
+    // Search form toggle
+    function showSearch() {
+      const searchForm = document.getElementById('search-form');
+      searchForm.classList.remove('hidden');
+      searchForm.classList.add('show', 'flex');
+      const searchInput = searchForm.querySelector('input[name="q"]');
+      if (searchInput) {
+        setTimeout(() => searchInput.focus(), 100);
+      }
+    }
+    
+    function hideSearch() {
+      const searchForm = document.getElementById('search-form');
+      searchForm.classList.add('hidden');
+      searchForm.classList.remove('show', 'flex');
+    }
+  </script>
+  
+</body>
+</html>
